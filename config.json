@@ -1,0 +1,75 @@
+{
+  "site": {
+    "title": "Cyberpunk Resume — Nexus Core Systems",
+    "brand": "NEXUS",
+    "tagline": "Systems Integration Engineer • Fictional Portfolio Template"
+  },
+  "person": {
+    "name": "Kairo Vex",
+    "role": "Systems Integration Engineer",
+    "summary": "Fictional sample profile for the cyberpunk resume template. Specialized in low-latency integration layers, distributed signal processing, and runtime hardening for edge deployments. All data herein is fictional and provided for template demonstration purposes only.",
+    "location": "Sector 7G, Neo-Kowloon",
+    "email": "contact@nullsector.example.net",
+    "phone": "+1-555-0147",
+    "links": [
+      { "label": "GitHub", "url": "https://github.com/example", "icon": "gh" },
+      { "label": "Terminal Log", "url": "https://logs.nullsector.example.net", "icon": ">" }
+    ]
+  },
+  "experience": [
+    {
+      "role": "Senior Systems Integration Engineer",
+      "company": "Null Sector Labs",
+      "period": "2021 — Present",
+      "location": "Remote / Neo-Kowloon",
+      "bullets": [
+        "Architected and maintained low-latency integration fabric linking 12+ distributed runtime services.",
+        "Reduced p99 signal-processing latency by 42% through runtime profiling and hot-path optimization.",
+        "Led on-call rotation for production edge nodes; cut mean-time-to-recovery from 45 min to 8 min.",
+        "Mentored 4 junior engineers in defensive integration patterns and observable system design."
+      ]
+    },
+    {
+      "role": "Integration Engineer",
+      "company": "Voidlink Systems",
+      "period": "2018 — 2021",
+      "location": "Sector 4, Neo-Kowloon",
+      "bullets": [
+        "Built REST and WebSocket gateways handling 10k+ concurrent sessions.",
+        "Migrated legacy monolith services to containerized micro-runtimes with zero downtime.",
+        "Implemented automated contract testing that blocked 37 breaking schema changes pre-release."
+      ]
+    }
+  ],
+  "skills": [
+    "C++", "Rust", "TypeScript", "Python", "WebSocket", "gRPC",
+    "Linux", "Docker", "Kubernetes", "Prometheus", "Grafana", "CI/CD"
+  ],
+  "projects": [
+    {
+      "name": "Neon Relay",
+      "desc": "Fictional low-latency pub/sub relay for edge runtimes with TLS termination and backpressure handling.",
+      "links": [
+        { "label": "Demo", "url": "https://demo.nullsector.example.net" },
+        { "label": "Source", "url": "https://github.com/example/neon-relay" }
+      ]
+    },
+    {
+      "name": "Kernel Trace Viewer",
+      "desc": "Fictional terminal-based kernel event tracer with flamegraph export and symbol resolution.",
+      "links": [
+        { "label": "Demo", "url": "https://demo.nullsector.example.net/trace" },
+        { "label": "Source", "url": "https://github.com/example/kernel-trace" }
+      ]
+    }
+  ],
+  "contact": {
+    "note": "Fictional contact information for template demonstration. Replace config.json with your own content — no build step required.",
+    "label": "Open a channel",
+    "method": "Comms array"
+  },
+  "accessibility": {
+    "skipLink": "Skip to main content",
+    "reducedMotionNote": "Respects prefers-reduced-motion"
+  }
+}
